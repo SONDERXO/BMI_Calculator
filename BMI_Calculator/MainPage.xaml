@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BMI_Calculator.MainPage"
+             Title="BMI Calculator"
+             Padding="20">
+  <VerticalStackLayout Spacing="12">
+    <Label Text="Choose units" />
+    <Picker x:Name="UnitsPicker">
+      <Picker.Items>
+        <x:String>Metric (kg, cm)</x:String>
+        <x:String>Imperial (lb, in)</x:String>
+      </Picker.Items>
+    </Picker>
+
+    <Label Text="Weight" />
+    <Entry x:Name="WeightEntry" Keyboard="Numeric" Placeholder="e.g. 70" />
+
+    <Label Text="Height" />
+    <Entry x:Name="HeightEntry" Keyboard="Numeric" Placeholder="e.g. 175" />
+
+    <Button Text="Calculate BMI" Clicked="OnCalculateClicked" />
+
+    <Label x:Name="ResultLabel" FontAttributes="Bold" FontSize="18" />
+    <Label x:Name="CategoryLabel" TextColor="Gray" />
+  </VerticalStackLayout>
+</ContentPage>
